@@ -1,0 +1,21 @@
+E:\Customer Service.Final\Client Loda.M\Client Loda.M\bin\Debug\Client Loda.M.exe.config
+E:\Customer Service.Final\Client Loda.M\Client Loda.M\bin\Debug\Client Loda.M.exe
+E:\Customer Service.Final\Client Loda.M\Client Loda.M\bin\Debug\Client Loda.M.pdb
+E:\Customer Service.Final\Client Loda.M\Client Loda.M\obj\Debug\Client Loda.M.csproj.AssemblyReference.cache
+E:\Customer Service.Final\Client Loda.M\Client Loda.M\obj\Debug\Client Loda.M.csproj.CoreCompileInputs.cache
+E:\Customer Service.Final\Client Loda.M\Client Loda.M\obj\Debug\Client Loda.M.exe
+E:\Customer Service.Final\Client Loda.M\Client Loda.M\obj\Debug\Client Loda.M.pdb
+E:\Customer Service.Final\Client-2\Client Loda.M\bin\Debug\Client Loda.M.exe.config
+E:\Customer Service.Final\Client-2\Client Loda.M\bin\Debug\Client Loda.M.exe
+E:\Customer Service.Final\Client-2\Client Loda.M\bin\Debug\Client Loda.M.pdb
+E:\Customer Service.Final\Client-2\Client Loda.M\obj\Debug\Client Loda.M.csproj.AssemblyReference.cache
+E:\Customer Service.Final\Client-2\Client Loda.M\obj\Debug\Client Loda.M.csproj.CoreCompileInputs.cache
+E:\Customer Service.Final\Client-2\Client Loda.M\obj\Debug\Client Loda.M.exe
+E:\Customer Service.Final\Client-2\Client Loda.M\obj\Debug\Client Loda.M.pdb
+E:\Customer Service.Final\Client-2Enqr\Client Loda.M\bin\Debug\Client Loda.M.exe.config
+E:\Customer Service.Final\Client-2Enqr\Client Loda.M\bin\Debug\Client Loda.M.exe
+E:\Customer Service.Final\Client-2Enqr\Client Loda.M\bin\Debug\Client Loda.M.pdb
+E:\Customer Service.Final\Client-2Enqr\Client Loda.M\obj\Debug\Client Loda.M.csproj.AssemblyReference.cache
+E:\Customer Service.Final\Client-2Enqr\Client Loda.M\obj\Debug\Client Loda.M.csproj.CoreCompileInputs.cache
+E:\Customer Service.Final\Client-2Enqr\Client Loda.M\obj\Debug\Client Loda.M.exe
+E:\Customer Service.Final\Client-2Enqr\Client Loda.M\obj\Debug\Client Loda.M.pdb

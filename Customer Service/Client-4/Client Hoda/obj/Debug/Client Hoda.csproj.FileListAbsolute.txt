@@ -1,0 +1,7 @@
+E:\Customer Service.Final\Client Hoda\Client Hoda\bin\Debug\Client Hoda.exe.config
+E:\Customer Service.Final\Client Hoda\Client Hoda\bin\Debug\Client Hoda.exe
+E:\Customer Service.Final\Client Hoda\Client Hoda\bin\Debug\Client Hoda.pdb
+E:\Customer Service.Final\Client Hoda\Client Hoda\obj\Debug\Client Hoda.csproj.AssemblyReference.cache
+E:\Customer Service.Final\Client Hoda\Client Hoda\obj\Debug\Client Hoda.csproj.CoreCompileInputs.cache
+E:\Customer Service.Final\Client Hoda\Client Hoda\obj\Debug\Client Hoda.exe
+E:\Customer Service.Final\Client Hoda\Client Hoda\obj\Debug\Client Hoda.pdb

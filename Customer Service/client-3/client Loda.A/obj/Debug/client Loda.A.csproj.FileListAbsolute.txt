@@ -1,0 +1,14 @@
+E:\Customer Service.Final\client Loda.A\client Loda.A\bin\Debug\client Loda.A.exe.config
+E:\Customer Service.Final\client Loda.A\client Loda.A\bin\Debug\client Loda.A.exe
+E:\Customer Service.Final\client Loda.A\client Loda.A\bin\Debug\client Loda.A.pdb
+E:\Customer Service.Final\client Loda.A\client Loda.A\obj\Debug\client Loda.A.csproj.AssemblyReference.cache
+E:\Customer Service.Final\client Loda.A\client Loda.A\obj\Debug\client Loda.A.csproj.CoreCompileInputs.cache
+E:\Customer Service.Final\client Loda.A\client Loda.A\obj\Debug\client Loda.A.exe
+E:\Customer Service.Final\client Loda.A\client Loda.A\obj\Debug\client Loda.A.pdb
+E:\Customer Service.Final\client-3\client Loda.A\bin\Debug\client Loda.A.exe.config
+E:\Customer Service.Final\client-3\client Loda.A\bin\Debug\client Loda.A.exe
+E:\Customer Service.Final\client-3\client Loda.A\bin\Debug\client Loda.A.pdb
+E:\Customer Service.Final\client-3\client Loda.A\obj\Debug\client Loda.A.csproj.AssemblyReference.cache
+E:\Customer Service.Final\client-3\client Loda.A\obj\Debug\client Loda.A.csproj.CoreCompileInputs.cache
+E:\Customer Service.Final\client-3\client Loda.A\obj\Debug\client Loda.A.exe
+E:\Customer Service.Final\client-3\client Loda.A\obj\Debug\client Loda.A.pdb

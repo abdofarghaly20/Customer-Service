@@ -1,0 +1,14 @@
+E:\Customer Service\Client Boda\ClientBoda\bin\Debug\ClientBoda.exe.config
+E:\Customer Service\Client Boda\ClientBoda\bin\Debug\ClientBoda.exe
+E:\Customer Service\Client Boda\ClientBoda\bin\Debug\ClientBoda.pdb
+E:\Customer Service\Client Boda\ClientBoda\obj\Debug\ClientBoda.csproj.AssemblyReference.cache
+E:\Customer Service\Client Boda\ClientBoda\obj\Debug\ClientBoda.csproj.CoreCompileInputs.cache
+E:\Customer Service\Client Boda\ClientBoda\obj\Debug\ClientBoda.exe
+E:\Customer Service\Client Boda\ClientBoda\obj\Debug\ClientBoda.pdb
+E:\Customer Service.Final\Client Boda\ClientBoda\bin\Debug\ClientBoda.exe.config
+E:\Customer Service.Final\Client Boda\ClientBoda\bin\Debug\ClientBoda.exe
+E:\Customer Service.Final\Client Boda\ClientBoda\bin\Debug\ClientBoda.pdb
+E:\Customer Service.Final\Client Boda\ClientBoda\obj\Debug\ClientBoda.csproj.AssemblyReference.cache
+E:\Customer Service.Final\Client Boda\ClientBoda\obj\Debug\ClientBoda.csproj.CoreCompileInputs.cache
+E:\Customer Service.Final\Client Boda\ClientBoda\obj\Debug\ClientBoda.exe
+E:\Customer Service.Final\Client Boda\ClientBoda\obj\Debug\ClientBoda.pdb
